@@ -1,0 +1,20 @@
+# Arquivos gerados / segredos / IDE — nunca versionar
+.env
+target/
+*.log
+*.class
+
+# Maven wrapper baixado
+!.mvn/wrapper/maven-wrapper.jar
+!.mvn/wrapper/maven-wrapper.properties
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Cobertura
+target/site/
